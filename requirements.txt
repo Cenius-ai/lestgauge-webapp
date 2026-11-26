@@ -1,0 +1,3 @@
+# LestGauge itself has no runtime dependencies - Python 3.9+ standard library only.
+# The pinned entry below is the test runner used by `python3 -m pytest`.
+pytest==8.3.3
